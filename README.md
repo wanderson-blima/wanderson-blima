@@ -1,83 +1,39 @@
-## Wanderson Lima
-<div align="left">
+# Wanderson Lima
 
-<a name="learning-now"></a>
+São mais de 8 anos trabalhando com dados. Hoje lidero a área e o uso de IA na Atlantica Hospitality International, uma das maiores administradoras hoteleiras multimarcas da América Latina.
 
-<img src="https://custom-icon-badges.herokuapp.com/badge/Power%20BI-0A0C10?logo=new_power_bi_logo&style=for-the-badge" alt="Power BI logo" title="Power BI" height="30" />
-&nbsp;
-<img src="https://custom-icon-badges.herokuapp.com/badge/Python-0A0C10?logo=pythonlogo01&style=for-the-badge" alt="Python logo" title="Python" height="30" />
-&nbsp;
-<img src="https://custom-icon-badges.herokuapp.com/badge/PySpark-0A0C10?logo=apache_spark_logo_icon_170560%20(2)&style=for-the-badge" alt="PySpark logo" title="PySpark" height="30" />
-&nbsp;
-<img src="https://custom-icon-badges.herokuapp.com/badge/SQL-0A0C10?logo=sql_server(4)&style=for-the-badge" alt="SQL logo" title="SQL" height="30" />
-&nbsp;
-<img src="https://custom-icon-badges.herokuapp.com/badge/VS%20Code-0A0C10?logo=visual_studio_code_1&style=for-the-badge" alt="Visual Studio Code logo" title="Visual Studio Code" height="30" />
-&nbsp;
-<img src="https://img.shields.io/badge/Git-0A0C10?logo=git&logoColor=F05032&style=for-the-badge" alt="Git logo" title="Git" height="30" />
-  
+## O que faço hoje
 
-<a name="learning-next"></a>
-  
-</div>
-<div align="justify">
+O código da empresa não fica aqui, mas dá para resumir o trabalho:
 
-**Com mais de 8 anos de experiencia com dados**, atualmente atuo como Gerente de Data & Analytics com foco em projetos estratégicos de Business Intelligence e Data Strategy em grandes organizações. Especializo-me em converter dados em impactos reais, como aumento de faturamento, redução de custos e otimização de processos.
-  
-## Experiência Principal
-**Tecnologias e Ferramentas:** Power BI, SQL, Python, Microsoft Fabric, Hadoop, Spark e Airflow. <br>
-**Foco em Resultados:** Histórico comprovado em Revenue Management, automação de processos críticos e cultivo de uma cultura data-driven, integrando tecnologia, análise e estratégia de negócios para maximizar ROI e impacto organizacional.
+- **IA em produção:** um agente autônomo trabalha junto com o time de dados, faz análises, propõe mudanças e só executa depois que alguém aprova.
+- **Plataforma de dados:** responsável pela construção da plataforma própria da empresa, que substituiu uma ferramenta contratada.
+- **Dados em cloud:** liderei a migração para o Microsoft Fabric em quatro meses, antes do prazo. Uma base única alimenta os relatórios, os produtos de dados e os agentes de IA.
+- **Cultura de dados:** implantação do Centro de Excelência de Dados e IA, que capacita pessoas de várias áreas da empresa.
 
-## Diferenciais Competitivos
-**Liderança Data-Driven:** Gestão de equipes de alta performance com ênfase em transformação digital. <br>
-**Resultados Mensuráveis:** Redução de 45% em custos de licenciamento, aumento de 83% na receita e projeções financeiras com 99% de assertividade. <br>
-**Arquitetura de Dados:** Experiência em Hadoop, Spark, Airflow, Microsoft Fabric e Data Warehouses escaláveis. <br>
-**Business Intelligence:** Criação de mais de 68 dashboards estratégicos, pipelines de dados completos e automações de processos. <br>
-**Revenue Management:** Estratégias data-based para rentabilidade e crescimento sustentável. <br>
+## Projetos que posso mostrar
 
-Aqui no GitHub, compartilho repositórios relacionados a análise de dados, automações em Python, dashboards em Power BI e projetos de engenharia de dados. Sinta-se à vontade para explorar, contribuir ou entrar em contato!
+| Projeto | O que é |
+|---|---|
+| [Score de crédito para telecom](https://github.com/wanderson-blima/pod-academy-credit-risk) | Modelo que prevê quem não paga a primeira fatura, construído com mais de 160 milhões de registros em Microsoft Fabric e Oracle Cloud. 3º lugar no Super Hackathon da PoD Academy. |
+| [Relatório premiado em Power BI](https://github.com/wanderson-blima/Challenge_Winner_Health_Substance_Abuse) | Vencedor da categoria Out of the Box Thinker em um desafio internacional com 154 relatórios inscritos. |
 
-</div>
-<br>
-<!-- GITHUB STATUS -->
+## Com o que trabalho
 
-## Github Stats
+Microsoft Fabric, Azure, Power BI, SQL, Python, PySpark, agentes de IA, MCP e governança de dados.
 
+Para trocar ideia: [LinkedIn](https://www.linkedin.com/in/wanderson-blima/)
 
-<div align="center">
-  
-<a href="https://github.com/wanderson-blima/GitHub_Stats_Transparent">
-  
-![Stats Overview](https://raw.githubusercontent.com/wanderson-blima/GitHub_Stats_Transparent/output/generated/overview.svg)
-![Most Used Languages](https://raw.githubusercontent.com/wanderson-blima/GitHub_Stats_Transparent/output/generated/languages.svg)
+<details>
+<summary>English</summary>
 
-</a>
-</div>
-<br>
+I have been working with data for more than 8 years. Today I lead the data area and the use of AI at Atlantica Hospitality International, one of the largest multi-brand hotel management companies in Latin America.
 
-<!-- TECNOLOGIAS
-## Technologies and tools
-<div align="center">
+- **AI in production:** an autonomous agent works alongside the data team, runs analyses, proposes changes and only carries them out after someone approves.
+- **Data platform:** responsible for building the company's own platform, which replaced a licensed tool.
+- **Cloud data:** I led the migration to Microsoft Fabric in four months, ahead of schedule. A single base feeds reports, data products and AI agents.
+- **Data culture:** implementation of the Data and AI Center of Excellence, which trains people from several departments.
 
-<a name="learning-now"></a>
+Company code is not published here. The projects above are the ones I can share: a credit score for telecom (3rd place in a hackathon) and an award-winning Power BI report.
 
-<img src="https://custom-icon-badges.herokuapp.com/badge/Python-0A0C10?logo=pythonlogo01&style=for-the-badge" alt="Python logo" title="Python" height="30" />
-&nbsp;
-<img src="https://custom-icon-badges.herokuapp.com/badge/Power%20BI-0A0C10?logo=new_power_bi_logo&style=for-the-badge" alt="Power BI logo" title="Power BI" height="30" />
-&nbsp;
-<img src="https://custom-icon-badges.herokuapp.com/badge/SQL-0A0C10?logo=sql_server(4)&style=for-the-badge" alt="SQL logo" title="SQL" height="30" />
-&nbsp;
-<img src="https://custom-icon-badges.herokuapp.com/badge/VS%20Code-0A0C10?logo=visual_studio_code_1&style=for-the-badge" alt="Visual Studio Code logo" title="Visual Studio Code" height="30" />
-&nbsp;
-<img src="https://img.shields.io/badge/Git-0A0C10?logo=git&logoColor=F05032&style=for-the-badge" alt="Git logo" title="Git" height="30" />
-
-<a name="learning-next"></a>
-  
-</div>
-<br> -->
-<br>
-
-<!-- REDES SOCIAIS -->
-<div align="center">
-    <a href="https://www.linkedin.com/in/wanderson-blima/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="25" target="_blank"></a>
-  
-</div>
+</details>
