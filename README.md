@@ -16,7 +16,7 @@ O código da empresa não fica aqui, mas dá para resumir o trabalho:
 | Projeto | O que é |
 |---|---|
 | [Score de crédito para telecom](https://github.com/wanderson-blima/pod-academy-credit-risk) | Modelo que prevê quem não paga a primeira fatura, construído com mais de 160 milhões de registros em Microsoft Fabric e Oracle Cloud. 3º lugar no Super Hackathon da PoD Academy. |
-| [Relatório premiado em Power BI](https://github.com/wanderson-blima/Challenge_Winner_Health_Substance_Abuse) | Vencedor da categoria Out of the Box Thinker em um desafio internacional com 154 relatórios inscritos. |
+| [Relatório premiado em Power BI](https://github.com/wanderson-blima/power-bi-substance-abuse) | Vencedor da categoria Out of the Box Thinker em um desafio internacional com 154 relatórios inscritos. |
 
 ## Com o que trabalho
 
