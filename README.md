@@ -15,6 +15,7 @@ O código da empresa não fica aqui, mas dá para resumir o trabalho:
 
 | Projeto | O que é |
 |---|---|
+| [Teste de Conhecimento da IA](https://wanderson-blima.github.io/teste-de-conhecimento-ia/) | Prova que fica entre o documento e os agentes de IA que respondem com ele, e a base nova só vai para uso depois de passar. Dá para testar no chat da página, sem instalar nada. O código está [neste repositório](https://github.com/wanderson-blima/teste-de-conhecimento-ia). |
 | [Score de crédito para telecom](https://github.com/wanderson-blima/pod-academy-credit-risk) | Modelo que prevê quem não paga a primeira fatura, construído com mais de 160 milhões de registros em Microsoft Fabric e Oracle Cloud. 3º lugar no Super Hackathon da PoD Academy. |
 | [Relatório premiado em Power BI](https://github.com/wanderson-blima/power-bi-substance-abuse) | Vencedor da categoria Out of the Box Thinker em um desafio internacional com 154 relatórios inscritos. |
 
@@ -34,6 +35,6 @@ I have been working with data for more than 8 years. Today I lead the data area 
 - **Cloud data:** I led the migration to Microsoft Fabric in four months, ahead of schedule. A single base feeds reports, data products and AI agents.
 - **Data culture:** implementation of the Data and AI Center of Excellence, which trains people from several departments.
 
-Company code is not published here. The projects above are the ones I can share: a credit score for telecom (3rd place in a hackathon) and an award-winning Power BI report.
+Company code is not published here. The projects above are the ones I can share: an [AI knowledge test](https://wanderson-blima.github.io/teste-de-conhecimento-ia/) that checks whether a knowledge base can be trusted before agents use it, a credit score for telecom (3rd place in a hackathon) and an award-winning Power BI report.
 
 </details>
