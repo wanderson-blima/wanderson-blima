@@ -17,7 +17,8 @@ O código da empresa não fica aqui, mas dá para resumir o trabalho:
 |---|---|
 | [Teste de Conhecimento da IA](https://wanderson-blima.github.io/teste-de-conhecimento-ia/) | Prova que fica entre o documento e os agentes de IA que respondem com ele, e a base nova só vai para uso depois de passar. Dá para testar no chat da página, sem instalar nada. O código está [neste repositório](https://github.com/wanderson-blima/teste-de-conhecimento-ia). |
 | [Score de crédito para telecom](https://github.com/wanderson-blima/pod-academy-credit-risk) | Modelo que prevê quem não paga a primeira fatura, construído com mais de 160 milhões de registros em Microsoft Fabric e Oracle Cloud. 3º lugar no Super Hackathon da PoD Academy. |
-| [Relatório premiado em Power BI](https://github.com/wanderson-blima/power-bi-substance-abuse) | Vencedor da categoria Out of the Box Thinker em um desafio internacional com 154 relatórios inscritos. |
+| [Relatório premiado em Power BI](https://wanderson-blima.github.io/power-bi-substance-abuse/) | Vencedor da categoria Out of the Box Thinker em um desafio internacional com 154 relatórios inscritos. |
+| [Receita de hotel em Power BI](https://wanderson-blima.github.io/power-bi-hotel-revenue/) | Relatório que mostra de onde vem a receita, quais agências mais vendem e quanto se perde em cancelamento. 2º lugar na categoria Non-Member do Power BI Challenge 22. |
 
 ## Com o que trabalho
 
