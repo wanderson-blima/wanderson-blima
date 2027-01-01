@@ -13,6 +13,8 @@ O código da empresa não fica aqui, mas dá para resumir o trabalho:
 
 ## Projetos que posso mostrar
 
+Juntei os projetos [em uma página](https://wanderson-blima.github.io/), com uma amostra de cada um para mexer ali mesmo.
+
 | Projeto | O que é |
 |---|---|
 | [Teste de Conhecimento da IA](https://wanderson-blima.github.io/teste-de-conhecimento-ia/) | Prova que fica entre o documento e os agentes de IA que respondem com ele, e a base nova só vai para uso depois de passar. Dá para testar no chat da página, sem instalar nada. O código está [neste repositório](https://github.com/wanderson-blima/teste-de-conhecimento-ia). |
